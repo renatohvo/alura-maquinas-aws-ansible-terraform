@@ -162,3 +162,9 @@ Principais comandos utilizados para gerenciar a infraestrutura AWS:
 | `terraform apply` | Aplicar as alterações. |
 | `terraform destroy` | Destruir a infraestrutura (quando necessário). |
 | `terraform apply -replace="aws_instance.app_server"` | Forçar a substituição diretamente no apply. |
+
+## Comandos Ansible
+
+```bash
+ansible-playbook playbook.yml -u ubuntu --private-key your_key.pem -i hosts.yml
+```
