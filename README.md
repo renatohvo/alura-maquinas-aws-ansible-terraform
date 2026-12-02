@@ -161,3 +161,4 @@ Principais comandos utilizados para gerenciar a infraestrutura AWS:
 | `terraform show` | Exibir informações da infraestrutura. |
 | `terraform apply` | Aplicar as alterações. |
 | `terraform destroy` | Destruir a infraestrutura (quando necessário). |
+| `terraform apply -replace="aws_instance.app_server"` | Forçar a substituição diretamente no apply. |
