@@ -40,6 +40,6 @@ resource "aws_instance" "app_server" {
   }
 
   tags = {
-    Name = "test aws terraform"
+    Name = "Terraform Ansible Python"
   }
 }
